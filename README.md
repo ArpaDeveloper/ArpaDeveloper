@@ -29,7 +29,8 @@ Outside of coding, you'll find me bouldering, drinking tea, reading, playing che
 <details>
 <summary>Click</summary>
  
-Developed a heuristic-based chess engine in Rust as part of my bachelor's thesis. Implemented move generation, board representation, search algorithms, and position evaluation, with a focus on computational efficiency, strategic decision-making, and performance optimization. Thesis and source code to be published in early 2027.
+Developed a heuristic-based chess engine in Rust as part of my bachelor's thesis. Implemented move generation, board representation, search algorithms, and position evaluation, with a focus on computational efficiency, strategic decision-making, and performance optimization. Check it out [here](https://github.com/ArpaDeveloper/Heron).
+
 
 </details>
 
