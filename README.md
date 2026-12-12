@@ -19,7 +19,7 @@ Outside of coding, you'll find me bouldering, drinking tea, reading, playing che
 
 *Tools & Software*
 
-`Git`,`Docker`,`AWS`,`Azure`,`Unity`,`Google Apps Script`
+`Git`,`Docker`,`AWS`,`Azure`,`Unity`,`Google Apps Script`,`Linux`
 
 
 
